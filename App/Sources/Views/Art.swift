@@ -13,10 +13,19 @@ struct LakeScene: View {
     var animate: Bool
 
     var body: some View {
-        TimelineView(.animation(minimumInterval: 0.1, paused: !animate)) { timeline in
-            let t = animate ? timeline.date.timeIntervalSinceReferenceDate : 0
-            Canvas { ctx, size in
-                LakeScene.draw(ctx: &ctx, size: size, lake: lake, t: t, lastSpot: lastSpot, castCount: castCount, floatStyle: floatStyle)
+        Group {
+            if animate {
+                TimelineView(.animation(minimumInterval: 0.1)) { timeline in
+                    let t = timeline.date.timeIntervalSinceReferenceDate.truncatingRemainder(dividingBy: 10_000)
+                    Canvas { ctx, size in
+                        LakeScene.draw(ctx: &ctx, size: size, lake: lake, t: t, lastSpot: lastSpot, castCount: castCount, floatStyle: floatStyle)
+                    }
+                }
+            } else {
+                // 止めている間は TimelineView を置かない（撮影・UI テスト・シートの間に描き直さない）
+                Canvas { ctx, size in
+                    LakeScene.draw(ctx: &ctx, size: size, lake: lake, t: 0, lastSpot: lastSpot, castCount: castCount, floatStyle: floatStyle)
+                }
             }
         }
         .accessibilityHidden(true)
@@ -327,16 +336,6 @@ struct FishCard: View {
                 if let item {
                     RoundedRectangle(cornerRadius: Theme.radiusS)
                         .fill(item.suit.map { Theme.suitSoft($0).mix(Theme.card, 0.45) } ?? Theme.card.mix(Theme.tin, 0.3))
-                    // 木目
-                    Canvas { ctx, size in
-                        for k in 0..<4 {
-                            var g = Path()
-                            let y = size.height * (0.2 + 0.2 * CGFloat(k))
-                            g.move(to: CGPoint(x: 0, y: y))
-                            g.addQuadCurve(to: CGPoint(x: size.width, y: y + 4), control: CGPoint(x: size.width / 2, y: y - 6))
-                            ctx.stroke(g, with: .color(Theme.cardEdge.opacity(0.35)), lineWidth: 1)
-                        }
-                    }
                     VStack(spacing: 0) {
                         HStack {
                             Text(item.isBoot ? "0" : "\(item.size)")
