@@ -13,9 +13,10 @@ struct PlayView: View {
                 HStack(alignment: .top, spacing: 14) {
                     VStack(spacing: 10) {
                         TopBar()
-                        LakeArea().frame(maxHeight: .infinity)
+                        LakeArea().frame(maxHeight: 520)
                         HandRow()
                         PreviewLine()
+                        Spacer(minLength: 0)
                     }
                     ScrollView {
                         VStack(spacing: 12) {
@@ -218,11 +219,15 @@ private struct HandRow: View {
 
     var body: some View {
         let run = model.run
+        // 勝負を見せている間は、勝負した 5 匹をそのまま見せる
+        let shown: [Catch?] = model.reveal.map { r in r.result.hand.map { Optional($0) } } ?? run.slots
         HStack(spacing: 6) {
             ForEach(0..<Rules.handSize, id: \.self) { i in
                 Button { model.toggle(i) } label: {
-                    FishCard(item: run.slots[i], marked: run.marked.contains(i),
-                             glow: run.phase == .deciding && highlight(i), fresh: model.lastSlot == i && !model.still)
+                    FishCard(item: i < shown.count ? shown[i] : nil, marked: model.reveal == nil && run.marked.contains(i),
+                             glow: model.reveal != nil ? (i < shown.count && shown[i]?.isBoot == false && model.reveal!.result.score.kind != .high)
+                                 : (run.phase == .deciding && highlight(i)),
+                             fresh: model.reveal == nil && model.lastSlot == i && !model.still)
                 }
                 .buttonStyle(.plain)
                 .accessibilityIdentifier("main.fish\(i)")

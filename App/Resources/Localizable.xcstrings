@@ -683,6 +683,17 @@
         }
       }
     },
+    "ルアーの札：スピナー＝その色 1 匹ごとに倍率、ワーム＝その色 1 匹ごとに大きさ、ジグ＝役で倍率、フライ＝役で掛け算、ランタン・目印＝釣れる魚が変わる。ルアー箱は 5 枚まで。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lures: spinners add mult per fish of a color, worms add size, jigs add mult for a hand, flies multiply for a hand, lanterns and markers change what bites. Your box holds 5."
+          }
+        }
+      }
+    },
     "ルアー札": {
       "extractionState": "manual",
       "localizations": {
@@ -1746,6 +1757,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Lakeside tackle shop"
+          }
+        }
+      }
+    },
+    "湖の記録": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lake log"
           }
         }
       }

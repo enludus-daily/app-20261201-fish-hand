@@ -27,6 +27,7 @@ struct RunSummary: Equatable {
     var newBest: Bool
     var lastLake: Lake
     var missedBy: Int
+    var lakeScores: [Int] = []
 }
 
 @MainActor
@@ -305,7 +306,8 @@ final class AppModel {
         if persists { save.store() }
         let won = run.phase == .won
         summary = RunSummary(kind: run.kind, lakes: lakes, lakeCount: run.lakeCount, score: run.totalScore, best: run.bestHand,
-                             won: won, streak: streak, newBest: newBest, lastLake: run.lake, missedBy: max(0, run.lake.target - run.lakeScore))
+                             won: won, streak: streak, newBest: newBest, lastLake: run.lake, missedBy: max(0, run.lake.target - run.lakeScore),
+                             lakeScores: run.lakeScores)
         if won { clearTick += 1; play(.fanfare) } else { loseTick += 1; play(.lose) }
         activeSheet = .result
     }

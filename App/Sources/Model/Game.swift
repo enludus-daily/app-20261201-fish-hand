@@ -58,6 +58,8 @@ struct RunState: Codable, Equatable, Sendable {
     var bestHand: HandKind = .high
     var fishCaught = 0
     var proPool = false
+    /// 湖ごとの点（超えた湖と、最後の湖）
+    var lakeScores: [Int] = []
 
     init(kind: RunKind, seed: UInt64, lakeCount: Int = Lake.freeCount, proPool: Bool = false) {
         self.kind = kind
@@ -130,6 +132,8 @@ struct RunState: Codable, Equatable, Sendable {
         marked = []
         redrawsUsed = 0
         lastCatch = nil
+        let lakeDone = lakeScore >= lake.target || handsLeft == 0
+        if lakeDone { lakeScores.append(lakeScore) }
         if lakeScore >= lake.target {
             if lakeIndex + 1 >= lakeCount {
                 phase = .won

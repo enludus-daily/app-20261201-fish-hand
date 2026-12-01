@@ -97,6 +97,7 @@ struct ResultSheet: View {
                     .fixedSize(horizontal: false, vertical: true)
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .woodCard()
+                LakeLog(summary: s)
                 if s.newBest && s.kind.countsForStreak {
                     Text(tr("連続の日数が、いちばん長くなった！", "Your longest streak yet!"))
                         .font(Theme.label(15, .heavy)).foregroundStyle(Theme.cream)
@@ -152,6 +153,32 @@ struct ResultSheet: View {
         default: return tr("後半の湖は倍率の掛け算が要る。フライの札（×2）を役と合わせよう。",
                            "Later lakes need multipliers. Pair fly lures (×2) with the hands you make.")
         }
+    }
+}
+
+/// 湖ごとの点と目標
+private struct LakeLog: View {
+    var summary: RunSummary
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Text(tr("湖の記録", "Lake log")).font(Theme.title(17)).foregroundStyle(Theme.ink)
+            ForEach(0..<min(summary.lakeCount, max(summary.lakeScores.count, 1)), id: \.self) { i in
+                let lake = Lake(index: i)
+                let score = i < summary.lakeScores.count ? summary.lakeScores[i] : 0
+                let cleared = score >= lake.target
+                HStack(spacing: 8) {
+                    Image(systemName: cleared ? "flag.fill" : "xmark.circle.fill")
+                        .foregroundStyle(cleared ? Theme.lanternDeep : Theme.mark)
+                    Text(lake.name).font(Theme.label(14, .heavy)).foregroundStyle(Theme.ink).lineLimit(1)
+                    Spacer()
+                    Text("\(score)").font(Theme.digits(15)).foregroundStyle(Theme.ink)
+                    Text("/ \(lake.target)").font(Theme.digits(12, .bold)).foregroundStyle(Theme.inkSoft)
+                }
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .woodCard()
     }
 }
 
@@ -359,6 +386,12 @@ struct HowtoSheet: View {
                 .woodCard(padding: 12)
             Text(tr("1 つの湖で勝負は 3 回、1 回の勝負で投げ直しは 2 回。3 回の合計が目標を超えたら次の湖へ。超えられなかったら、その日はおしまい。",
                     "Each lake gives you 3 hands and 2 recasts per hand. Beat the target with the 3-hand total to move on. Miss it and the day is over."))
+                .font(Theme.label(14, .semibold)).foregroundStyle(Theme.ink)
+                .fixedSize(horizontal: false, vertical: true)
+                .woodCard(padding: 12)
+            HandTable()
+            Text(tr("ルアーの札：スピナー＝その色 1 匹ごとに倍率、ワーム＝その色 1 匹ごとに大きさ、ジグ＝役で倍率、フライ＝役で掛け算、ランタン・目印＝釣れる魚が変わる。ルアー箱は 5 枚まで。",
+                    "Lures: spinners add mult per fish of a color, worms add size, jigs add mult for a hand, flies multiply for a hand, lanterns and markers change what bites. Your box holds 5."))
                 .font(Theme.label(14, .semibold)).foregroundStyle(Theme.ink)
                 .fixedSize(horizontal: false, vertical: true)
                 .woodCard(padding: 12)

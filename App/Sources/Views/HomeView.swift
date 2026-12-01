@@ -12,7 +12,8 @@ struct HomeView: View {
                 HStack(alignment: .top, spacing: 14) {
                     VStack(spacing: 12) {
                         Header()
-                        Hero().frame(maxHeight: .infinity)
+                        Hero().frame(maxHeight: 560)
+                        Spacer(minLength: 0)
                     }
                     ScrollView {
                         VStack(spacing: 12) {
