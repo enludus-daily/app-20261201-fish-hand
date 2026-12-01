@@ -60,7 +60,6 @@ struct HomeView: View {
                     }
                     .buttonStyle(LanternButtonStyle())
                     .frame(maxWidth: .infinity)
-                    .layoutPriority(1)
                     .accessibilityIdentifier("main.daily")
                 }
             }
