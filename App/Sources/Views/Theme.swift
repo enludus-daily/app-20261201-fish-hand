@@ -103,6 +103,15 @@ extension Color {
 /// 木の板の地（横の板目と、板の継ぎ目）
 struct PlankBackground: View {
     var body: some View {
+        if Launch.isFreshUITest {
+            // UI テストでは描画を軽くする（押せる判定が描き直しを待ち続けないように）
+            Theme.plank.accessibilityHidden(true)
+        } else {
+            planks
+        }
+    }
+
+    private var planks: some View {
         Canvas { ctx, size in
             ctx.fill(Path(CGRect(origin: .zero, size: size)), with: .color(Theme.plank))
             let h: CGFloat = 34

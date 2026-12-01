@@ -23,8 +23,9 @@ struct LakeScene: View {
                 }
             } else {
                 // 止めている間は TimelineView を置かない（撮影・UI テスト・シートの間に描き直さない）
+                let light = Launch.isFreshUITest
                 Canvas { ctx, size in
-                    LakeScene.draw(ctx: &ctx, size: size, lake: lake, t: 0, lastSpot: lastSpot, castCount: castCount, floatStyle: floatStyle)
+                    LakeScene.draw(ctx: &ctx, size: size, lake: lake, t: 0, lastSpot: lastSpot, castCount: castCount, floatStyle: floatStyle, light: light)
                 }
             }
         }
@@ -42,7 +43,7 @@ struct LakeScene: View {
 
     static let horizon: CGFloat = 0.42
 
-    static func draw(ctx: inout GraphicsContext, size: CGSize, lake: Lake, t: Double, lastSpot: Spot?, castCount: Int, floatStyle: Int) {
+    static func draw(ctx: inout GraphicsContext, size: CGSize, lake: Lake, t: Double, lastSpot: Spot?, castCount: Int, floatStyle: Int, light: Bool = false) {
         let w = size.width, h = size.height
         let hy = h * horizon
         let dusk = lake.dusk
@@ -53,7 +54,7 @@ struct LakeScene: View {
                                                          Theme.skyLow.mix(Color(hex: 0x8A3E5E), dusk * 0.7)]),
                                        startPoint: .zero, endPoint: CGPoint(x: 0, y: hy)))
         // 星（夜に近い湖ほど）
-        if dusk > 0.3 {
+        if dusk > 0.3 && !light {
             var r = SeededRandom(seed: UInt64(lake.index) + 5)
             for _ in 0..<Int(30 * dusk) {
                 let x = CGFloat(r.unit()) * w, y = CGFloat(r.unit()) * hy * 0.6
@@ -100,7 +101,7 @@ struct LakeScene: View {
         }
         // きらめき
         var r = SeededRandom(seed: 77)
-        for i in 0..<26 {
+        for i in 0..<(light ? 0 : 26) {
             let bx = CGFloat(r.unit()) * w, by = hy + 10 + CGFloat(r.unit()) * (h - hy - 14)
             let phase = sin(t * 3 + Double(i) * 1.7)
             let a = 0.25 + 0.35 * max(0, phase)
@@ -123,7 +124,7 @@ struct LakeScene: View {
         let sp = CGPoint(x: w * sc.x, y: h * sc.y)
         ctx.fill(Path(ellipseIn: CGRect(x: sp.x - w * 0.2, y: sp.y - h * 0.07, width: w * 0.4, height: h * 0.16)),
                  with: .color(Theme.sparkle.opacity(0.13)))
-        for i in 0..<9 {
+        for i in 0..<(light ? 0 : 9) {
             let x = w * (0.01 + 0.025 * CGFloat(i))
             let top = h * (0.6 + 0.04 * CGFloat(i % 3))
             var p = Path()
