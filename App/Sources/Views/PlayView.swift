@@ -257,9 +257,10 @@ private struct PreviewLine: View {
 
     var body: some View {
         let run = model.run
-        let p = run.preview
+        // 勝負を見せている間は、勝負した 5 匹の役と点
+        let p = model.reveal?.result.score ?? run.preview
         HStack(spacing: 8) {
-            if run.hand.isEmpty {
+            if run.hand.isEmpty && model.reveal == nil {
                 Text(tr("湖をタップして、5 匹釣ろう", "Tap the lake to catch 5 fish"))
                     .font(Theme.label(14, .heavy)).foregroundStyle(Theme.ink)
             } else {
