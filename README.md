@@ -63,7 +63,7 @@
 3. 湖を超えて釣具屋で札を 1 枚 → 次の湖へ。
 
 ## 撮影の場面（`-screenshotScene`）
-`onboarding` `onboarding2` `onboarding3` `home` `empty` `play` `decide` `reveal` `shop` `late` `pro` `result` `book` `days` `settings` `howto` `paywall` `wide`（広い画面を強制） `widehome`。末尾 `_ja` で日本語。
+`onboarding` `onboarding2` `onboarding3`（CI では撮らない） `home` `empty` `play` `decide` `reveal` `shop` `late` `pro` `result` `book` `days` `settings` `howto` `paywall` `wide`（広い画面を強制） `widehome`。末尾 `_ja` で日本語。
 
 ## ビルド
 XcodeGen（`project.yml`）。CI は `.github/workflows/ci.yml`（daily-actions の再利用ワークフロー）。画面の言葉は `tr("日本語", "English")` で書き、`python3 scripts/gen-strings.py` で `Localizable.xcstrings` を作る。アイコンは `scripts/make-icon-fish.py`（Pillow）。

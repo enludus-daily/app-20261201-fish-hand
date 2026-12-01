@@ -265,30 +265,33 @@ struct SaveTests {
 
 /// うれしい・惜しいを数字で確かめる（README「うれしい・怖いを数字で」。試作の Python と同じ考え方）
 struct BalanceTests {
-    @Test func goodPlayersReachTheBayAndRandomOnesDont() {
-        let seeds = (0..<100).map { UInt64($0) * 7919 + 11 }
-        var cleared = 0, near = 0
-        for s in seeds {
-            var run = RunState(kind: .free, seed: s)
-            var solver = Solver(smart: true, seed: s ^ 0x5A5A)
-            solver.play(&run)
-            if run.phase == .won { cleared += 1 }
-            near += solver.nearFlushes
+    /// 種ごとの遊びを並べて走らせる（CI の時間を短くする）
+    static func playAll(_ seeds: [UInt64], smart: Bool) async -> [(won: Bool, near: Int)] {
+        await withTaskGroup(of: (Bool, Int).self) { group in
+            for s in seeds {
+                group.addTask {
+                    var run = RunState(kind: .free, seed: s)
+                    var solver = Solver(smart: smart, seed: smart ? s ^ 0x5A5A : s)
+                    solver.play(&run)
+                    return (run.phase == .won, solver.nearFlushes)
+                }
+            }
+            var out: [(won: Bool, near: Int)] = []
+            for await r in group { out.append((r.0, r.1)) }
+            return out
         }
-        let share = Double(cleared) / Double(seeds.count)
+    }
+
+    @Test func goodPlayersReachTheBayAndRandomOnesDont() async {
+        let smart = await BalanceTests.playAll((0..<100).map { UInt64($0) * 7919 + 11 }, smart: true)
+        let share = Double(smart.filter { $0.won }.count) / Double(smart.count)
+        let nearPerRun = Double(smart.map { $0.near }.reduce(0, +)) / Double(smart.count)
+        let random = await BalanceTests.playAll((0..<200).map { UInt64($0) * 104_729 + 3 }, smart: false)
+        let randomShare = Double(random.filter { $0.won }.count) / Double(random.count)
+        print("BalanceTests: smart \(share) near/run \(nearPerRun) random \(randomShare)")
         #expect(share >= 0.4, "札を役に合わせる解き手は 8 湖まで 4 割以上: \(share)")
         #expect(share <= 0.85, "上手でも全部は超えられない: \(share)")
-        let nearPerRun = Double(near) / Double(seeds.count)
         #expect(nearPerRun >= 1.0, "「フラッシュまであと 1 匹」が 1 回の遊びに 1 回以上: \(nearPerRun)")
-
-        var randomCleared = 0
-        for s in (0..<200).map({ UInt64($0) * 104_729 + 3 }) {
-            var run = RunState(kind: .free, seed: s)
-            var solver = Solver(smart: false, seed: s)
-            solver.play(&run)
-            if run.phase == .won { randomCleared += 1 }
-        }
-        let randomShare = Double(randomCleared) / 200
         #expect(randomShare <= 0.1, "でたらめは 1 割以下: \(randomShare)")
     }
 }
