@@ -1,21 +1,21 @@
 {
   "_doc": "App Store Connect に API で入れる情報（.github/workflows/asc.yml の metadata が読む）。文字数：name・subtitle 30、keywords 100（カンマ区切り）、promotionalText 170、description 4000。カテゴリの ID は EDUCATION・PRODUCTIVITY・UTILITIES・LIFESTYLE・HEALTH_AND_FITNESS など。審査への提出と App プライバシーの申告は本人が行う。",
   "locale": "ja",
-  "name": "",
-  "subtitle": "",
-  "primaryCategory": "",
-  "secondaryCategory": "",
+  "name": "ゆうやけ釣りポーカー",
+  "subtitle": "5匹釣って役を作る湖のローグライト",
+  "primaryCategory": "GAMES",
+  "secondaryCategory": "ENTERTAINMENT",
   "supportUrl": "https://github.com/enludus-daily/app-20261201-fish-hand/issues",
   "privacyPolicyUrl": "https://github.com/enludus-daily/app-20261201-fish-hand/blob/main/PRIVACY.md",
-  "keywords": "",
-  "promotionalText": "",
-  "description": "",
-  "whatToTest": "",
+  "keywords": "釣り,ポーカー,役,カード,ローグライト,パズル,魚,ルアー,湖,フラッシュ,デッキ構築,一人用,オフライン",
+  "promotionalText": "夕暮れの湖で 5 匹釣って、ポーカーの役を作ろう。浅瀬・桟橋の下・深みのどこに投げるかで、出る魚が変わる。今日の湖はだれでも同じ魚。",
+  "description": "夕暮れの湖で魚を 5 匹釣って、ポーカーの役で点を作る、1 回 10〜15 分のローグライトです。\n\n■ 遊び方\n・魚の種類がマーク（マス・バス・ナマズ・コイ）、大きさ（1〜10）が数字。\n・湖の 3 か所をタップして投げる。浅瀬は小さい魚ばかり、桟橋の下は中くらい、深みは大物か長靴の賭け。\n・いらない魚は逃がして、1 回の勝負で 2 回まで投げ直せる。\n・点 ＝ 大きさの合計 × 役の倍率。3 回の勝負の合計で湖の目標を超えると、次の湖へ。\n・湖を超えたら、湖のほとりの釣具屋でルアー札を 1 枚。役に合う札を集めると、点が何倍にも跳ねる。\n\n■ 毎日遊べる\n・今日の湖：日付で決まり、だれでも同じ魚が出る。続けた日数を記録。\n・役の図鑑（10 種）、種類ごとのいちばんの大物、ルアー札の図鑑。\n・勝負の終わりに保存され、途中から続けられる。\n\n■ Pro（買い切り）\n・湖 16（9〜16 は夜の湖）\n・ルアー札 60 枚\n・過去 30 日の湖のやり直し\n・目標なしの練習\n・浮きの色 3 種\n\n広告なし。データは端末の中だけで、集めません。",
+  "whatToTest": "今日の湖へ → 湖の 3 か所（下のボタンでも可）に投げて 5 匹 → 魚をタップして逃がし投げ直す → 勝負。湖を超えたら釣具屋で札を選ぶ。英語の画面、ホームの図鑑・過去の日・設定、Pro の購入と復元（サンドボックス）も確かめてください。",
   "en-US": {
-    "name": "",
-    "subtitle": "",
-    "keywords": "",
-    "promotionalText": "",
-    "description": ""
+    "name": "Fish Hand: Dusk Lake Poker",
+    "subtitle": "Catch 5 fish, make poker hands",
+    "keywords": "fishing,poker,roguelike,card,deckbuilder,solitaire,puzzle,lure,lake,flush,offline,strategy",
+    "promotionalText": "Catch five fish at a sunset lake and make poker hands. Where you cast decides what bites. Today's lakes give everyone the same fish.",
+    "description": "Catch five fish at a sunset lake and score them as a poker hand. A 10–15 minute roguelike.\n\nHOW IT PLAYS\n- A fish's kind is its suit (trout, bass, catfish, carp) and its size (1–10) is its rank.\n- Tap one of three spots to cast. The shallows give small fry, under the pier gives mid-size fish, and deep water is a gamble: trophies or old boots.\n- Release fish you don't need and recast, up to twice per hand.\n- Points = total size × hand multiplier. Beat each lake's target over three hands to move on.\n- Clear a lake and pick a lure at the lakeside tackle shop. Lures that fit your hands make scores soar.\n\nCOME BACK DAILY\n- Today's lakes: set by the date, so everyone gets the same fish. Keep your streak.\n- A hand book (10 hands), your biggest catch of each kind, and a lure collection.\n- Progress saves after each hand, so you can pick up where you left off.\n\nPRO (one-time purchase)\n- 16 lakes (9–16 are night lakes)\n- 60 lures\n- Replay the last 30 days\n- Practice without targets\n- 3 float colors\n\nNo ads. Your data stays on your device and is never collected."
   }
 }

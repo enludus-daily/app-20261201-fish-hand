@@ -19,7 +19,7 @@ struct PlayView: View {
                     }
                     ScrollView {
                         VStack(spacing: 12) {
-                            if model.run.phase == .shop { ShopPanel() }
+                            if model.run.phase == .shop && model.reveal == nil { ShopPanel() }
                             LureBox(vertical: true)
                             HandTable()
                         }
@@ -31,7 +31,7 @@ struct PlayView: View {
             } else {
                 VStack(spacing: 8) {
                     TopBar()
-                    if model.run.phase == .shop {
+                    if model.run.phase == .shop && model.reveal == nil {
                         LakeArea().frame(height: 150)
                         ScrollView { ShopPanel() }
                     } else {
@@ -423,6 +423,7 @@ private struct BottomBar: View {
                     .accessibilityIdentifier("main.result")
             }
         }
+        .disabled(model.reveal != nil)
         .padding(.horizontal, 14)
         .padding(.top, 10)
         .padding(.bottom, 8)
