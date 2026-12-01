@@ -3,15 +3,23 @@
   "products": [
     {
       "type": "NON_CONSUMABLE",
-      "productId": "com.enludus.daily.template.pro",
-      "referenceName": "Pro",
+      "productId": "com.enludus.daily.024.pro",
+      "referenceName": "Fish Hand Pro",
       "price": 480,
       "familySharable": true,
-      "reviewNote": "Pro を買うと、すべての〇〇と詳しい振り返りが使えます。課金の画面は設定 > Pro から開けます。",
+      "reviewNote": "Pro を買うと、湖 16（9〜16 は夜の湖）、ルアー札 60 枚、過去 30 日の湖のやり直し、目標なしの練習、浮きの色 3 種が使えます。課金の画面は ホーム > 設定 > Pro を見る、または 過去の日 の鍵の付いた日から開けます。",
       "reviewScreenshot": "docs/iap/paywall.png",
       "localizations": [
-        {"locale": "ja", "name": "Pro", "description": "すべての〇〇と詳しい振り返り"},
-        {"locale": "en-US", "name": "Pro", "description": "All 〇〇 and detailed reviews"}
+        {
+          "locale": "ja",
+          "name": "釣りポーカー Pro",
+          "description": "湖 16・札 60・過去 30 日・練習・浮きの色"
+        },
+        {
+          "locale": "en-US",
+          "name": "Fish Hand Pro",
+          "description": "16 lakes, 60 lures, past 30 days, practice"
+        }
       ]
     }
   ]

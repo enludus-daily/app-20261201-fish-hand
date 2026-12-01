@@ -1,42 +1,2301 @@
 {
   "sourceLanguage": "ja",
   "strings": {
-    "はじめる": {
+    "%@ 1 匹ごとに ×%@": {
+      "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "×%2$@ per %1$@"
           }
         }
       }
     },
-    "リセット": {
+    "%@ 1 匹ごとに 倍率 +%d": {
+      "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset"
+            "value": "+%2$d mult per %1$@"
           }
         }
       }
     },
-    "1 たす": {
+    "%@ 1 匹ごとに 大きさ +%d": {
+      "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add 1"
+            "value": "+%2$d size per %1$@"
           }
         }
       }
     },
-    "回数 %lld": {
+    "%@ ─ 勝負しよう": {
+      "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Count %lld"
+            "value": "%@ — time to show down"
+          }
+        }
+      }
+    },
+    "%@ で Pro にする": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get Pro for %@"
+          }
+        }
+      }
+    },
+    "%@ の目標まで、あと %d 点だった。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You were %2$d points short at %1$@."
+          }
+        }
+      }
+    },
+    "%@ を含むと ×%@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "×%2$@ with %1$@"
+          }
+        }
+      }
+    },
+    "%@ を含むと 倍率 +%d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%2$d mult with %1$@"
+          }
+        }
+      }
+    },
+    "%@ を含むと 大きさ +%d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%2$d size with %1$@"
+          }
+        }
+      }
+    },
+    "%@ を超えた！ 釣具屋で札を 1 枚": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ cleared! Pick a lure"
+          }
+        }
+      }
+    },
+    "%d 匹を逃がした。投げ直そう": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Released %d. Cast again"
+          }
+        }
+      }
+    },
+    "%d 匹逃がして投げ直す": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Release %d & recast"
+          }
+        }
+      }
+    },
+    "%d 点": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d pts"
+          }
+        }
+      }
+    },
+    "1 つの湖で勝負 +1": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+1 hand per lake"
+          }
+        }
+      }
+    },
+    "1 つの湖で勝負は 3 回、1 回の勝負で投げ直しは 2 回。3 回の合計が目標を超えたら次の湖へ。超えられなかったら、その日はおしまい。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Each lake gives you 3 hands and 2 recasts per hand. Beat the target with the 3-hand total to move on. Miss it and the day is over."
+          }
+        }
+      }
+    },
+    "1 回の最高点": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Best score"
+          }
+        }
+      }
+    },
+    "1 枚えらぼう。次は %@（目標 %d 点）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pick one. Next: %@ (target %d)"
+          }
+        }
+      }
+    },
+    "3 匹と 2 匹": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Three plus a pair"
+          }
+        }
+      }
+    },
+    "5 匹そろった。捨てる魚を選ぶか、勝負": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hand is full. Pick fish to release, or show down"
+          }
+        }
+      }
+    },
+    "5 匹釣って、役を作る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Catch 5 fish. Make a hand."
+          }
+        }
+      }
+    },
+    "Pro を使っています。ありがとう！": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You have Pro. Thank you!"
+          }
+        }
+      }
+    },
+    "Pro を見る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See Pro"
+          }
+        }
+      }
+    },
+    "あと少しで湾だった！": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "So close to the bay!"
+          }
+        }
+      }
+    },
+    "いい手ごたえ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nice bites"
+          }
+        }
+      }
+    },
+    "いちばんの大物": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Biggest catches"
+          }
+        }
+      }
+    },
+    "いちばんの役：%@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Best hand: %@"
+          }
+        }
+      }
+    },
+    "いつも 倍率 +%d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Always +%d mult"
+          }
+        }
+      }
+    },
+    "いまは %@。捨てる魚をタップして投げ直せる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ now. Tap fish to release and recast"
+          }
+        }
+      }
+    },
+    "いまは購入できません。通信を確かめて、あとでもう一度開いてください。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchases aren't available right now. Check your connection and try again later."
+          }
+        }
+      }
+    },
+    "このアプリ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About"
+          }
+        }
+      }
+    },
+    "ため池": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Farm Pond"
+          }
+        }
+      }
+    },
+    "つぎは %@（目標 %d 点）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next: %@ (target %d)"
+          }
+        }
+      }
+    },
+    "つぎへ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next"
+          }
+        }
+      }
+    },
+    "つづき（湖 %d）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resume (lake %d)"
+          }
+        }
+      }
+    },
+    "どこに投げるかで、出る魚が変わる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where you cast decides what bites"
+          }
+        }
+      }
+    },
+    "ぬしの淵": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Old One's Pool"
+          }
+        }
+      }
+    },
+    "ばらばら": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "High fish"
+          }
+        }
+      }
+    },
+    "まだ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not yet"
+          }
+        }
+      }
+    },
+    "まだ手にしていない札": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not found yet"
+          }
+        }
+      }
+    },
+    "まだ結果がない。今日の湖で釣ってみよう": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No results yet. Try today's lakes"
+          }
+        }
+      }
+    },
+    "もう一度": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Play again"
+          }
+        }
+      }
+    },
+    "ゆうやけ釣りポーカー": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fish Hand"
+          }
+        }
+      }
+    },
+    "コイ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carp"
+          }
+        }
+      }
+    },
+    "ストレート": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Straight"
+          }
+        }
+      }
+    },
+    "ストレートフラッシュ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Straight flush"
+          }
+        }
+      }
+    },
+    "スリーカード": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Three of a kind"
+          }
+        }
+      }
+    },
+    "ダム湖": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dam Reservoir"
+          }
+        }
+      }
+    },
+    "ツーペア": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Two pair"
+          }
+        }
+      }
+    },
+    "データはこの端末の中だけ。集めない・送らない。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your data stays on this device. Nothing is collected or sent."
+          }
+        }
+      }
+    },
+    "ナマズ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Catfish"
+          }
+        }
+      }
+    },
+    "バス": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bass"
+          }
+        }
+      }
+    },
+    "ファイブカード": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Five of a kind"
+          }
+        }
+      }
+    },
+    "フォーカード": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Four of a kind"
+          }
+        }
+      }
+    },
+    "フラッシュ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flush"
+          }
+        }
+      }
+    },
+    "フラッシュまで、あと 1 匹だった…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Just one fish short of a flush…"
+          }
+        }
+      }
+    },
+    "フラッシュまで、あと 1 匹！": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One fish away from a flush!"
+          }
+        }
+      }
+    },
+    "フルハウス": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Full house"
+          }
+        }
+      }
+    },
+    "プライバシーポリシー": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy policy"
+          }
+        }
+      }
+    },
+    "ホームへ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Home"
+          }
+        }
+      }
+    },
+    "マス": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trout"
+          }
+        }
+      }
+    },
+    "ミノー（種類ごとに ×1.25）・銀のスプーン・幸運の長靴など": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minnows (×1.25 per kind), Silver Spoon, Lucky Boot and more"
+          }
+        }
+      }
+    },
+    "ルアーの札で、点が跳ねる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lures make scores soar"
+          }
+        }
+      }
+    },
+    "ルアー札": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lures"
+          }
+        }
+      }
+    },
+    "ルアー札 60 枚（＋30）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "60 lures (+30)"
+          }
+        }
+      }
+    },
+    "ルアー箱": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tackle box"
+          }
+        }
+      }
+    },
+    "ルアー箱がいっぱい。札を選んでから、入れ替える札をルアー箱でタップ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your box is full. Pick a lure, then tap one in your box to swap"
+          }
+        }
+      }
+    },
+    "ワンペア": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pair"
+          }
+        }
+      }
+    },
+    "一度の購入で、ずっと。今日の湖は無料のまま。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One purchase, forever. Today's lakes stay free."
+          }
+        }
+      }
+    },
+    "世界のはての湖": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lake at World's End"
+          }
+        }
+      }
+    },
+    "中くらい 3〜8・長靴 1 割": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mid 3–8 · 10% boots"
+          }
+        }
+      }
+    },
+    "今日の湖": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's lakes"
+          }
+        }
+      }
+    },
+    "今日の湖へ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's lakes"
+          }
+        }
+      }
+    },
+    "今日の湖をもう一度": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's lakes again"
+          }
+        }
+      }
+    },
+    "今日の釣りはここまで": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "That's it for today"
+          }
+        }
+      }
+    },
+    "今日はだれでも同じ魚が出る。浅瀬・桟橋の下・深みに投げて 5 匹、役を作って 8 つの湖を超えよう。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everyone gets the same fish today. Cast into the shallows, under the pier or deep water, make hands, and clear 8 lakes."
+          }
+        }
+      }
+    },
+    "倍率": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mult"
+          }
+        }
+      }
+    },
+    "入れ替える札を、ルアー箱からタップ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap a lure in your box to swap out"
+          }
+        }
+      }
+    },
+    "全部の湖を超えた！": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every lake cleared!"
+          }
+        }
+      }
+    },
+    "全部の湖を超えた！ 明日はちがう魚が来る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All lakes cleared! New fish tomorrow"
+          }
+        }
+      }
+    },
+    "効果音": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sound effects"
+          }
+        }
+      }
+    },
+    "勝負": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hands"
+          }
+        }
+      }
+    },
+    "勝負 残り %d、投げ直し 残り %d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d hands left, %d recasts left"
+          }
+        }
+      }
+    },
+    "勝負！": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show down!"
+          }
+        }
+      }
+    },
+    "古城の堀": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Castle Moat"
+          }
+        }
+      }
+    },
+    "合計の点": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Points"
+          }
+        }
+      }
+    },
+    "同じ大きさが 2 匹": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2 fish of the same size"
+          }
+        }
+      }
+    },
+    "同じ大きさが 2 組": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Two sizes twice"
+          }
+        }
+      }
+    },
+    "同じ大きさが 3 匹": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3 fish of the same size"
+          }
+        }
+      }
+    },
+    "同じ大きさが 4 匹": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4 fish of the same size"
+          }
+        }
+      }
+    },
+    "同じ大きさが 5 匹": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 fish of the same size"
+          }
+        }
+      }
+    },
+    "同じ大きさをそろえるなら、桟橋の下。小さい魚を集めるなら浅瀬。いらない魚は逃がして投げ直そう。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For matching sizes, try under the pier. For small fry, the shallows. Release fish you don't need and recast."
+          }
+        }
+      }
+    },
+    "同じ種類が 5 匹": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 fish of one kind"
+          }
+        }
+      }
+    },
+    "同じ種類で 5 つ続く": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One kind, 5 in a row"
+          }
+        }
+      }
+    },
+    "図鑑": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Book"
+          }
+        }
+      }
+    },
+    "夕なぎの湾": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calm Dusk Bay"
+          }
+        }
+      }
+    },
+    "夕なぎの湾の向こうまで": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All the way past the bay"
+          }
+        }
+      }
+    },
+    "夕焼けの湖。金のコイ 5 匹でフラッシュの見本": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A lake at sunset. Example: five gold carp make a flush"
+          }
+        }
+      }
+    },
+    "夜光": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glow"
+          }
+        }
+      }
+    },
+    "夜光・金・桜": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glow, gold, blossom"
+          }
+        }
+      }
+    },
+    "大きさ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Size"
+          }
+        }
+      }
+    },
+    "大きさ 7 が 3 匹 ─ スリーカード": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Three 7s — three of a kind"
+          }
+        }
+      }
+    },
+    "大きさが 5 つ続く": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 sizes in a row"
+          }
+        }
+      }
+    },
+    "大きさが偶数の魚 1 匹ごとに 倍率 +%d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%d mult per even-sized fish"
+          }
+        }
+      }
+    },
+    "大きさが奇数の魚 1 匹ごとに 大きさ +%d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%d size per odd-sized fish"
+          }
+        }
+      }
+    },
+    "大きさの合計を、もう一度足す": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Counts total size twice"
+          }
+        }
+      }
+    },
+    "大物 2 割・長靴 3 割": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "20% big · 30% boots"
+          }
+        }
+      }
+    },
+    "大物！ %@ %dcm": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Big one! %@ %dcm"
+          }
+        }
+      }
+    },
+    "大物（8 以上）1 匹ごとに 倍率 +%d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%d mult per big fish (8+)"
+          }
+        }
+      }
+    },
+    "大物（8 以上）1 匹ごとに 大きさ +%d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%d size per big fish (8+)"
+          }
+        }
+      }
+    },
+    "小さい 1〜5・赤と緑": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Small 1–5 · red & green"
+          }
+        }
+      }
+    },
+    "小魚（3 以下）1 匹ごとに 倍率 +%d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%d mult per small fry (3 or less)"
+          }
+        }
+      }
+    },
+    "小魚（3 以下）1 匹ごとに 大きさ +%d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%d size per small fry (3 or less)"
+          }
+        }
+      }
+    },
+    "山上湖": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summit Lake"
+          }
+        }
+      }
+    },
+    "役": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hands"
+          }
+        }
+      }
+    },
+    "役 %d 種を作った": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d hands made"
+          }
+        }
+      }
+    },
+    "役と倍率": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hands & mult"
+          }
+        }
+      }
+    },
+    "役なし": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hand"
+          }
+        }
+      }
+    },
+    "役の図鑑": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hand book"
+          }
+        }
+      }
+    },
+    "後半の湖は倍率の掛け算が要る。フライの札（×2）を役と合わせよう。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Later lakes need multipliers. Pair fly lures (×2) with the hands you make."
+          }
+        }
+      }
+    },
+    "承認を待っています。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for approval."
+          }
+        }
+      }
+    },
+    "投げ直し": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recasts"
+          }
+        }
+      }
+    },
+    "投げ直しはもう使い切った": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No recasts left"
+          }
+        }
+      }
+    },
+    "振動": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haptics"
+          }
+        }
+      }
+    },
+    "捨てて投げ直す回数 +1": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+1 recast per hand"
+          }
+        }
+      }
+    },
+    "日つづけて": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "day streak"
+          }
+        }
+      }
+    },
+    "星見の池": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stargazer Pond"
+          }
+        }
+      }
+    },
+    "最初の池で、日が沈んだ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The sun set at the first pond"
+          }
+        }
+      }
+    },
+    "最大 %dcm": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Max %dcm"
+          }
+        }
+      }
+    },
+    "最長の連続": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Best streak"
+          }
+        }
+      }
+    },
+    "月の入江": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moon Cove"
+          }
+        }
+      }
+    },
+    "札の組み合わせを、気楽に試せる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try lure combos with no pressure"
+          }
+        }
+      }
+    },
+    "札は役に合わせて選ぶと強い。フラッシュを狙うなら、その色のスピナーやワーム。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pick lures that fit your hands. Going for flushes? Grab spinners or worms of that color."
+          }
+        }
+      }
+    },
+    "札をえらばずに次の湖へ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skip and go to the next lake"
+          }
+        }
+      }
+    },
+    "桜": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blossom"
+          }
+        }
+      }
+    },
+    "桟橋の下": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Under the pier"
+          }
+        }
+      }
+    },
+    "桟橋の下で、半分は%@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Under the pier: half are %@"
+          }
+        }
+      }
+    },
+    "桟橋の下でも大物（〜10）が出る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Big fish (up to 10) under the pier too"
+          }
+        }
+      }
+    },
+    "氷の湖": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ice Lake"
+          }
+        }
+      }
+    },
+    "河口": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "River Mouth"
+          }
+        }
+      }
+    },
+    "浅瀬": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shallows"
+          }
+        }
+      }
+    },
+    "浅瀬で、ひとつ前の魚と同じ種類が出やすい": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shallows: often the same kind as your last fish"
+          }
+        }
+      }
+    },
+    "浅瀬に多い": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Common in the shallows"
+          }
+        }
+      }
+    },
+    "浅瀬は小さい魚ばかり、深みは大物か長靴の賭け。いらない魚は逃がして、1 回に 2 回まで投げ直せる。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shallows give small fry. Deep water is a gamble: trophy fish or old boots. Release fish and recast up to twice per hand."
+          }
+        }
+      }
+    },
+    "浮きの色": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Float color"
+          }
+        }
+      }
+    },
+    "浮きの色 3 種": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3 float colors"
+          }
+        }
+      }
+    },
+    "深み": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deep water"
+          }
+        }
+      }
+    },
+    "深みで長靴が出ない（かわりに大物）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deep water: no boots, big fish instead"
+          }
+        }
+      }
+    },
+    "深みに多い": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Common in deep water"
+          }
+        }
+      }
+    },
+    "深みの長靴が半分になる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halves boots in deep water"
+          }
+        }
+      }
+    },
+    "深み：大物 2 割・長靴 3 割": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deep: 20% trophies, 30% boots"
+          }
+        }
+      }
+    },
+    "渓流": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mountain Creek"
+          }
+        }
+      }
+    },
+    "湖": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lakes"
+          }
+        }
+      }
+    },
+    "湖 %d / %d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lakes %d / %d"
+          }
+        }
+      }
+    },
+    "湖 %d まで。もう一度で記録をのばせる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reached lake %d. Try again to beat it"
+          }
+        }
+      }
+    },
+    "湖 %d/%d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lake %d/%d"
+          }
+        }
+      }
+    },
+    "湖 %d・目標 %d 点まで": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d lakes · up to %d pts"
+          }
+        }
+      }
+    },
+    "湖 16（9〜16 は夜の湖）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "16 lakes (9–16 are night lakes)"
+          }
+        }
+      }
+    },
+    "湖の 3 か所のどこかをタップして投げよう": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap one of the three spots to cast"
+          }
+        }
+      }
+    },
+    "湖のほとりの釣具屋": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lakeside tackle shop"
+          }
+        }
+      }
+    },
+    "湖へ行く": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Head to the lake"
+          }
+        }
+      }
+    },
+    "湖をタップして、5 匹釣ろう": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap the lake to catch 5 fish"
+          }
+        }
+      }
+    },
+    "湖を超えたら、釣具屋で札を 1 枚。役に合う札を集めると、点が何倍にもなる。毎日ちがう湖が来る。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear a lake, then pick a lure at the shop. Lures that fit your hands multiply your score. New lakes every day."
+          }
+        }
+      }
+    },
+    "湖を超えると、釣具屋で札がもらえる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear a lake to pick a lure at the shop"
+          }
+        }
+      }
+    },
+    "滝つぼ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waterfall Pool"
+          }
+        }
+      }
+    },
+    "火山の湖": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crater Lake"
+          }
+        }
+      }
+    },
+    "点 ＝（魚の大きさの合計 ＋ 札の足し）×（役の倍率 ＋ 札の足し）× 札の掛け算。長靴は 0 で、フラッシュとストレートの邪魔になる。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Points = (total size + lure bonus) × (hand mult + lure bonus) × lure multipliers. Boots count as 0 and break flushes and straights."
+          }
+        }
+      }
+    },
+    "目標 %d 点のうち %d 点": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%2$d of %1$d points"
+          }
+        }
+      }
+    },
+    "目標なしの練習": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Practice without targets"
+          }
+        }
+      }
+    },
+    "目標なしの練習（湖 16・札 60）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Practice, no targets (16 lakes, 60 lures)"
+          }
+        }
+      }
+    },
+    "空き": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empty"
+          }
+        }
+      }
+    },
+    "結果": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Results"
+          }
+        }
+      }
+    },
+    "結果を見る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See results"
+          }
+        }
+      }
+    },
+    "緑": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Green"
+          }
+        }
+      }
+    },
+    "腕のいい釣り人": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A skilled angler"
+          }
+        }
+      }
+    },
+    "自由に釣る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Free play"
+          }
+        }
+      }
+    },
+    "自由に釣るで、湖 8 の先へ。目標は 32,000 点まで": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go past lake 8 in free play. Targets up to 32,000"
+          }
+        }
+      }
+    },
+    "自由の最高の湖": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Best free run"
+          }
+        }
+      }
+    },
+    "葦の湖": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reed Lake"
+          }
+        }
+      }
+    },
+    "設定": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        }
+      }
+    },
+    "読み込み中…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading…"
+          }
+        }
+      }
+    },
+    "購入できませんでした。時間をおいて試してください。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The purchase didn't go through. Please try again later."
+          }
+        }
+      }
+    },
+    "購入を復元": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore purchases"
+          }
+        }
+      }
+    },
+    "赤": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Red"
+          }
+        }
+      }
+    },
+    "赤白": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Classic"
+          }
+        }
+      }
+    },
+    "超えた湖": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lakes"
+          }
+        }
+      }
+    },
+    "逃がす": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Release"
+          }
+        }
+      }
+    },
+    "連続が切れた日も、全部の湖を超えに行ける": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go back and clear the days you missed"
+          }
+        }
+      }
+    },
+    "連続の日数が、いちばん長くなった！": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your longest streak yet!"
+          }
+        }
+      }
+    },
+    "遊び方": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How to play"
+          }
+        }
+      }
+    },
+    "遊んだ日の記録。過去の湖のやり直しは Pro。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your past days. Replaying old lakes is Pro."
+          }
+        }
+      }
+    },
+    "過去 30 日の湖を、もう一度釣れる。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replay the lakes of the last 30 days."
+          }
+        }
+      }
+    },
+    "過去 30 日の湖をやり直す": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replay the last 30 days"
+          }
+        }
+      }
+    },
+    "過去の日": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Past days"
+          }
+        }
+      }
+    },
+    "金": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gold"
+          }
+        }
+      }
+    },
+    "金のコイ 5 匹で %@ ─ %d × %d = %d 点": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 gold carp: %@ — %d × %d = %d pts"
+          }
+        }
+      }
+    },
+    "釣った魚 %d 匹・長靴 %d 足": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d fish caught · %d boots"
+          }
+        }
+      }
+    },
+    "釣っていない": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not played"
+          }
+        }
+      }
+    },
+    "釣りポーカー Pro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fish Hand Pro"
+          }
+        }
+      }
+    },
+    "長靴": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Old boot"
+          }
+        }
+      }
+    },
+    "長靴 1 足ごとに ×%@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "×%@ per old boot"
+          }
+        }
+      }
+    },
+    "長靴 1 足ごとに 倍率 +%d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%d mult per old boot"
+          }
+        }
+      }
+    },
+    "長靴だ…（捨てて投げ直せる）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An old boot… (you can recast)"
+          }
+        }
+      }
+    },
+    "閉じる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "霧の沼": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Misty Marsh"
+          }
+        }
+      }
+    },
+    "青": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blue"
+          }
+        }
+      }
+    },
+    "音と振動": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sound & haptics"
+          }
+        }
+      }
+    },
+    "魚": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fish"
+          }
+        }
+      }
+    },
+    "魚の種類がマーク、大きさが数字。同じ大きさでペア、同じ種類 5 匹でフラッシュ。3 回の勝負の合計で、湖の目標の点を超えよう。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kind is the suit, size is the rank. Same sizes make pairs, five of one kind make a flush. Beat each lake's target over 3 hands."
+          }
+        }
+      }
+    },
+    "魚を選んで投げ直す（%d）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pick fish to recast (%d)"
           }
         }
       }

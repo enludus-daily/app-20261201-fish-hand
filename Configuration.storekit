@@ -1,0 +1,35 @@
+{
+  "identifier": "1A5E0024",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "480",
+      "familyShareable": true,
+      "internalID": "D5F00024-0001",
+      "localizations": [
+        {
+          "description": "湖 16・札 60・過去 30 日・練習・浮きの色",
+          "displayName": "釣りポーカー Pro",
+          "locale": "ja"
+        },
+        {
+          "description": "16 lakes, 60 lures, past 30 days, practice",
+          "displayName": "Fish Hand Pro",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.enludus.daily.024.pro",
+      "referenceName": "Fish Hand Pro",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_locale": "ja_JP",
+    "_storefront": "JPN"
+  },
+  "subscriptionGroups": [],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}
