@@ -47,6 +47,7 @@ struct PlayView: View {
         }
         .safeAreaInset(edge: .bottom, spacing: 0) {
             BottomBar()
+                .accessibilityHidden(model.activeSheet != nil)
         }
     }
 }

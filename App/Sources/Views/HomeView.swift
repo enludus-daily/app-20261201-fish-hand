@@ -68,6 +68,8 @@ struct HomeView: View {
             .padding(.bottom, 8)
             .background(Theme.plankDark.ignoresSafeArea(edges: .bottom))
             .overlay(alignment: .top) { Rectangle().fill(Theme.plankLight).frame(height: 2) }
+            // シートが出ている間は、下に隠れたボタンを読み上げ・UI テストの対象から外す
+            .accessibilityHidden(model.activeSheet != nil)
         }
     }
 }
