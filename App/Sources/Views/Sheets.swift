@@ -49,7 +49,7 @@ private struct SheetFrame<Content: View, Bottom: View>: View {
             .padding(.horizontal, 16)
             .padding(.top, 16)
             .padding(.bottom, 8)
-            .background(Theme.plankDark)
+            .background(Theme.plankDark.ignoresSafeArea(edges: .top))
         }
         .safeAreaInset(edge: .bottom, spacing: 0) {
             bottom
@@ -105,7 +105,7 @@ struct ResultSheet: View {
             } bottom: {
                 HStack(spacing: 10) {
                     Button { model.retry() } label: { Text(tr("もう一度", "Play again")).lineLimit(1).minimumScaleFactor(0.7) }
-                        .buttonStyle(ChipButtonStyle())
+                        .buttonStyle(ChipButtonStyle(wide: true))
                         .frame(maxWidth: .infinity)
                         .accessibilityIdentifier("main.retry")
                     Button { model.activeSheet = nil; model.quit() } label: { Text(tr("ホームへ", "Home")).lineLimit(1) }

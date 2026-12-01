@@ -210,7 +210,7 @@ final class AppModel {
     }
 
     func toggle(_ i: Int) {
-        guard reveal == nil else { return }
+        guard reveal == nil, run.phase == .deciding, run.slots.indices.contains(i), run.slots[i] != nil else { return }
         if run.redrawsLeft == 0 {
             banner = tr("投げ直しはもう使い切った", "No recasts left")
             play(.nope)

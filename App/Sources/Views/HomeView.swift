@@ -45,12 +45,12 @@ struct HomeView: View {
                         Button { model.resume() } label: {
                             Text(trf("つづき（湖 %d）", "Resume (lake %d)", current.lakeIndex + 1)).lineLimit(1).minimumScaleFactor(0.6)
                         }
-                        .buttonStyle(ChipButtonStyle())
+                        .buttonStyle(ChipButtonStyle(wide: true))
                         .frame(maxWidth: .infinity)
                         .accessibilityIdentifier("main.resume")
                     } else {
                         Button { model.startFree() } label: { Text(tr("自由に釣る", "Free play")).lineLimit(1).minimumScaleFactor(0.6) }
-                            .buttonStyle(ChipButtonStyle())
+                            .buttonStyle(ChipButtonStyle(wide: true))
                             .frame(maxWidth: .infinity)
                             .accessibilityIdentifier("main.free")
                     }
@@ -261,6 +261,6 @@ private struct Shortcuts: View {
             .frame(maxWidth: .infinity)
             .accessibilityIdentifier("main.settings")
         }
-        .buttonStyle(ChipButtonStyle())
+        .buttonStyle(ChipButtonStyle(wide: true))
     }
 }

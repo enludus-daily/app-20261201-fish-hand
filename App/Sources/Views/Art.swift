@@ -529,7 +529,8 @@ struct LureCard: View {
                         .lineLimit(2).minimumScaleFactor(0.6).multilineTextAlignment(.center)
                 }
                 .padding(4)
-                .frame(maxWidth: .infinity, minHeight: 64)
+                .frame(maxWidth: .infinity)
+                .frame(height: 64)
             } else {
                 HStack(spacing: 10) {
                     LureGlyph(shape: lure.shape, color: lure.color).frame(width: 46, height: 42)

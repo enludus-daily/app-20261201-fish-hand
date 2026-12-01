@@ -130,18 +130,15 @@ private struct LakeArea: View {
                 ForEach(Spot.allCases, id: \.self) { spot in
                     let c = LakeScene.center(spot)
                     Button { model.cast(spot) } label: {
-                        VStack(spacing: 1) {
-                            Text(spot.name).font(Theme.label(13, .black)).foregroundStyle(Theme.cream)
-                            Text(spot.hint).font(Theme.label(10, .bold)).foregroundStyle(Theme.creamSoft)
-                        }
+                        Text(spot.name).font(Theme.label(13, .black)).foregroundStyle(Theme.cream)
                         .lineLimit(1).minimumScaleFactor(0.6)
                         .padding(.horizontal, 8).padding(.vertical, 4)
                         .background(Capsule().fill(Color.black.opacity(0.55)))
                         .overlay(Capsule().stroke(model.run.phase == .casting ? Theme.sun.opacity(0.9) : Theme.creamSoft.opacity(0.3), lineWidth: 1.5))
                     }
                     .buttonStyle(.plain)
-                    .frame(maxWidth: geo.size.width * 0.36)
-                    .position(x: geo.size.width * c.x, y: min(geo.size.height - 22, geo.size.height * c.y + 30))
+                    .frame(maxWidth: geo.size.width * 0.31)
+                    .position(x: geo.size.width * c.x, y: spot == .deep ? min(geo.size.height - 52, geo.size.height * c.y + 28) : geo.size.height - 20)
                     .disabled(model.run.phase != .casting || model.reveal != nil)
                     .accessibilityIdentifier("lake.\(spot)")
                 }
@@ -227,7 +224,6 @@ private struct HandRow: View {
                              glow: run.phase == .deciding && highlight(i), fresh: model.lastSlot == i && !model.still)
                 }
                 .buttonStyle(.plain)
-                .disabled(run.slots[i] == nil || run.phase != .deciding)
                 .accessibilityIdentifier("main.fish\(i)")
                 .accessibilityLabel(run.slots[i]?.name ?? tr("空き", "Empty"))
                 .accessibilityValue(run.marked.contains(i) ? tr("逃がす", "Release") : "")
@@ -311,7 +307,8 @@ private struct LureBox: View {
                         } else {
                             RoundedRectangle(cornerRadius: 10)
                                 .stroke(Theme.creamSoft.opacity(0.5), style: StrokeStyle(lineWidth: 1.2, dash: [4, 3]))
-                                .frame(maxWidth: .infinity, minHeight: 64)
+                                .frame(maxWidth: .infinity)
+                                .frame(height: 64)
                         }
                     }
                 }
@@ -402,7 +399,7 @@ private struct BottomBar: View {
                             .lineLimit(2).minimumScaleFactor(0.6).multilineTextAlignment(.center)
                             .frame(maxWidth: .infinity)
                     }
-                    .buttonStyle(ChipButtonStyle())
+                    .buttonStyle(ChipButtonStyle(wide: true))
                     .frame(maxWidth: .infinity)
                     .disabled(!run.canRedraw || model.reveal != nil)
                     .accessibilityIdentifier("main.redraw")
@@ -414,7 +411,7 @@ private struct BottomBar: View {
                 }
             case .shop:
                 Button { model.skipShop() } label: { Text(tr("札をえらばずに次の湖へ", "Skip and go to the next lake")).lineLimit(1).minimumScaleFactor(0.7) }
-                    .buttonStyle(ChipButtonStyle())
+                    .buttonStyle(ChipButtonStyle(wide: true))
                     .frame(maxWidth: .infinity)
                     .accessibilityIdentifier("main.skip")
             case .won, .lost:

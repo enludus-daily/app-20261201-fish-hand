@@ -189,14 +189,16 @@ struct LanternButtonStyle: ButtonStyle {
 struct ChipButtonStyle: ButtonStyle {
     @Environment(\.isEnabled) private var enabled
 
-    init() {}
+    var wide = false
+
+    init(wide: Bool = false) { self.wide = wide }
 
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
             .font(Theme.label(15, .heavy))
             .foregroundStyle(Theme.cream)
             .padding(.horizontal, 12)
-            .frame(minHeight: 44)
+            .frame(maxWidth: wide ? .infinity : nil, minHeight: 44)
             .background(
                 ZStack {
                     RoundedRectangle(cornerRadius: 12).fill(Color.black.opacity(0.45)).offset(y: configuration.isPressed ? 1 : 3)
