@@ -14,7 +14,10 @@ struct LakeScene: View {
 
     var body: some View {
         Group {
-            if animate {
+            if Launch.isFreshUITest {
+                // UI テストでは Canvas を描かない（CI のシミュレータは CPU で描くため重い）
+                LinearGradient(colors: [Theme.skyMid, Theme.waterTop, Theme.waterDeep], startPoint: .top, endPoint: .bottom)
+            } else if animate {
                 TimelineView(.animation(minimumInterval: 0.1)) { timeline in
                     let t = timeline.date.timeIntervalSinceReferenceDate.truncatingRemainder(dividingBy: 10_000)
                     Canvas { ctx, size in
@@ -199,8 +202,15 @@ enum Bobber {
 struct FishGlyph: View {
     var suit: Suit
     var body: some View {
-        Canvas { ctx, size in FishGlyph.draw(ctx: &ctx, rect: CGRect(origin: .zero, size: size), suit: suit) }
-            .accessibilityHidden(true)
+        Group {
+            if Launch.isFreshUITest {
+                // UI テストでは Canvas を描かない
+                Capsule().fill(Theme.suit(suit)).padding(.vertical, 8).padding(.horizontal, 4)
+            } else {
+                Canvas { ctx, size in FishGlyph.draw(ctx: &ctx, rect: CGRect(origin: .zero, size: size), suit: suit) }
+            }
+        }
+        .accessibilityHidden(true)
     }
 
     static func outline(_ r: CGRect) -> Path {
@@ -300,6 +310,14 @@ struct FishGlyph: View {
 /// 長靴（外れ）
 struct BootGlyph: View {
     var body: some View {
+        if Launch.isFreshUITest {
+            RoundedRectangle(cornerRadius: 4).fill(Color(hex: 0x4E5A3C)).padding(10).accessibilityHidden(true)
+        } else {
+            art
+        }
+    }
+
+    private var art: some View {
         Canvas { ctx, size in
             let r = CGRect(origin: .zero, size: size).insetBy(dx: size.width * 0.22, dy: size.height * 0.1)
             var p = Path()
